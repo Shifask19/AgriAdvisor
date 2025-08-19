@@ -21,10 +21,16 @@ An intelligent agricultural advisory platform designed for Indian farmers, provi
 ## Quick Start
 
 ```bash
+
 # Backend setup
 cd backend
-pip install -r requirements.txt
-uvicorn main:app --reload
+python -m venv venv              # create virtual environment
+.\venv\Scripts\activate          # activate (Windows PowerShell)
+# source venv/bin/activate       # activate (macOS/Linux)
+
+pip install -r requirements.txt  # install dependencies
+uvicorn main:app --reload        # run FastAPI backend
+
 
 # Frontend setup
 cd frontend
